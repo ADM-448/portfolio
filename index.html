@@ -372,7 +372,56 @@
                     </div>
                 </div>
 
-                <!-- 2. SDR JARVIS (1 coluna) -->
+                <!-- 2. InTalenti BI (Destaque - 2 colunas) -->
+                <div class="project-card project-span-2">
+                    <div class="project-tags">
+                        <span class="tag tag-highlight">BI &amp; Inteligência Salarial</span>
+                        <span class="tag">Laravel 11</span>
+                        <span class="tag tag-blue">Queues &amp; Scraping</span>
+                        <span class="tag">Excel / CSV Ingestion</span>
+                        <span class="tag">MySQL</span>
+                    </div>
+
+                    <h3>InTalenti BI — Inteligência Salarial &amp; Benchmarking de Mercado</h3>
+
+                    <div class="code-mockup">
+                        <div class="code-mockup-header">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                            <span class="code-title">Services/SpreadsheetParserService.php &bull; Data Pipeline</span>
+                        </div>
+                        <div class="code-content"><span class="code-comment">// Normalização de cargos e ingestão assíncrona de mercado</span>
+<span class="code-var">$cargo</span> = <span class="code-call">$this</span>-&gt;cargoNormalizer-&gt;normalizar(<span class="code-var">$linha</span>[<span class="code-string">'titulo'</span>]);
+<span class="code-call">ScrapeMarketSalaryJob</span>::dispatch(<span class="code-var">$cargo</span>, <span class="code-var">$regiao</span>)-&gt;onQueue(<span class="code-string">'market-bi'</span>);</div>
+                    </div>
+
+                    <div class="project-narrative">
+                        <div class="narrative-row">
+                            <strong><i class="fas fa-crosshairs"></i> O Desafio:</strong>
+                            Unificar planilhas heterogêneas de RH com formatos divergentes de moeda e cargos para entregar análises de quartis salariais, benchmarking externo e simulações de planos de carreira.
+                        </div>
+                        <div class="narrative-row">
+                            <strong><i class="fas fa-cubes"></i> A Arquitetura:</strong>
+                            Desenvolvida em Laravel 11 com pipeline de ingestão Excel/CSV (`SpreadsheetParserService`, `BrazilianCurrencyParser` e `CargoNormalizerService`) e coleta semanal assíncrona de mercado via Jobs/Queues.
+                        </div>
+                        <div class="narrative-row">
+                            <strong><i class="fas fa-chart-line"></i> O Impacto:</strong>
+                            Plataforma em produção (<a href="https://bi.intalenti.com.br/" target="_blank">bi.intalenti.com.br</a>) oferecendo dashboards executivos com Chart.js, auditoria de convenções coletivas e relatórios gerenciais em PDF.
+                        </div>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://bi.intalenti.com.br/" target="_blank" class="project-link-main">
+                            <i class="fas fa-external-link-alt"></i> Acessar Plataforma ao Vivo
+                        </a>
+                        <a href="https://github.com/ADM-448/intalenti-bi-showcase" target="_blank" class="project-link-secondary">
+                            <i class="fab fa-github"></i> Estudo de Caso Completo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3. SDR JARVIS (1 coluna) -->
                 <div class="project-card">
                     <div class="project-tags">
                         <span class="tag tag-highlight">Multi-tenant CRM</span>
@@ -497,12 +546,12 @@
                         </div>
                         <div class="narrative-row">
                             <strong><i class="fas fa-chart-line"></i> O Impacto:</strong>
-                            Plataforma em produção (<a href="https://intalenti.com.br/vagas/IntalenTIVagasMVC/public/auth/login" target="_blank">intalenti.com.br/vagas/</a>) atendendo secretarias públicas e empresas parceiras com triagem geográfica de candidatos e alta estabilidade.
+                            Plataforma em produção (<a href="https://intalenti.com.br/vagas/IntalenTIVagasMVC/public/auth/login" target="_blank">intalenti.com.br/vagas</a>) atendendo secretarias públicas e empresas parceiras com triagem geográfica de candidatos e alta estabilidade.
                         </div>
                     </div>
 
                     <div class="project-links">
-                        <a href="https://intalenti.com.br/vagas/" target="_blank" class="project-link-main">
+                        <a href="https://intalenti.com.br/vagas/IntalenTIVagasMVC/public/auth/login" target="_blank" class="project-link-main">
                             <i class="fas fa-external-link-alt"></i> Acessar Plataforma ao Vivo
                         </a>
                     </div>
